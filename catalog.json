@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "party": {
+        "format": "ROBOSTUDIO_POPLAND_PARTY",
+        "version": 3,
+        "id": "pilot-christmas-001",
+        "title": "크리스마스 홈파티",
+        "description": "지인용 원격 목록 검증 파티",
+        "stagePrompts": [
+          "환영: 메리 크리스마스!",
+          "준비: 각자 간식을 소개해요.",
+          "게임: 겨울 단어를 몸짓으로 표현해요.",
+          "축하: 함께 환호해요.",
+          "마무리: 다음 만남을 약속해요."
+        ],
+        "creatorId": null,
+        "creatorName": null,
+        "parentPartyId": null,
+        "revision": 1
+      },
+      "categories": [
+        "크리스마스",
+        "홀리데이"
+      ]
+    }
+  ]
+}
